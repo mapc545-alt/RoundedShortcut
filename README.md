@@ -4,6 +4,9 @@ Windows 快捷方式批量圆角工具，纯本地运行，处理前自动备份
 
 ## 本次更新
 
+<img width="1493" height="1022" alt="screenshot" src="https://github.com/user-attachments/assets/8228f1c6-5534-4c34-bffe-2f73f9f29a88" />
+
+
 ### 透明图标背景
 
 - 自动识别只有透明底和前景图案的图标。
