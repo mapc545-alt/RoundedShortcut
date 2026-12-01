@@ -4,8 +4,8 @@ Windows 快捷方式批量圆角工具，纯本地运行，处理前自动备份
 
 ## 效果示例
 
-<img width="112" height="112" alt="屏幕截图 2026-11-27 230030" src="https://github.com/user-attachments/assets/0bbe24e1-b921-416b-b003-d6b8df6b9aec" />
-<img width="112" height="112" alt="屏幕截图 2026-12-01 144125" src="https://github.com/user-attachments/assets/fd96a5b0-f711-4427-aaa5-727a937092af" />
+<img width="252" height="106" alt="image" src="https://github.com/user-attachments/assets/d9796af9-0450-4d47-9b37-e92eba69f3d5" />
+
 
 ## 本次更新
 
