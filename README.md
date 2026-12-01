@@ -2,6 +2,11 @@
 
 Windows 快捷方式批量圆角工具，纯本地运行，处理前自动备份。
 
+## 效果示例
+
+<img width="193" height="120" alt="屏幕截图 2026-11-27 230030" src="https://github.com/user-attachments/assets/fdede474-296f-4667-89a1-ae905c1e845f" />
+<img width="195" height="112" alt="屏幕截图 2026-12-01 144125" src="https://github.com/user-attachments/assets/25a8e39f-df2c-443f-a67e-652d21b8b6f1" />
+
 ## 本次更新
 
 <img width="1493" height="1022" alt="screenshot" src="https://github.com/user-attachments/assets/8228f1c6-5534-4c34-bffe-2f73f9f29a88" />
