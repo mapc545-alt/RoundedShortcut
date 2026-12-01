@@ -4,7 +4,7 @@ Windows 快捷方式批量圆角工具，纯本地运行，处理前自动备份
 
 ## 效果示例
 
-<img width="252" height="106" alt="image" src="https://github.com/user-attachments/assets/d9796af9-0450-4d47-9b37-e92eba69f3d5" />
+<img width="197" height="96" alt="image" src="https://github.com/user-attachments/assets/a06a30db-f88a-40e9-ac21-c32aaefaf515" />
 
 
 ## 本次更新
